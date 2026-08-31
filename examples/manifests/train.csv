@@ -1,0 +1,4 @@
+case_id,image,label_type,annotation,domain,spacing_z,spacing_y,spacing_x
+lidc_mask_example,/path/to/lidc/image.npy,mask,/path/to/lidc/mask.npy,0,1.0,0.7,0.7
+pn9_box_example,/path/to/pn9/image.npy,box,"40,42,38,58,61,60",3,1.0,0.7,0.7
+

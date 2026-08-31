@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use the official WCC4MS implementation, please cite the WCC4MS paper."
+title: "Official PyTorch Implementation of WCC4MS"
+type: software
+version: 1.0.0
+date-released: 2026-08-29
+license: MIT
+authors:
+  - family-names: Lan
+    given-names: Tianzhong
+  - family-names: Jiang
+    given-names: Weili
+  - family-names: Liu
+    given-names: Yisong
+  - family-names: Zhou
+    given-names: Yi
+  - family-names: Bai
+    given-names: Junqi
+  - family-names: Yeo
+    given-names: Si Yong
+  - family-names: Yang
+    given-names: Xulei
+  - family-names: Zhu
+    given-names: Min
+preferred-citation:
+  type: article
+  title: "Wavelet-Driven Cross-Domain Consistency for Mixed-Supervised 3D Tumor Segmentation"
+  year: 2026
+  authors:
+    - family-names: Lan
+      given-names: Tianzhong
+    - family-names: Jiang
+      given-names: Weili
+    - family-names: Liu
+      given-names: Yisong
+    - family-names: Zhou
+      given-names: Yi
+    - family-names: Bai
+      given-names: Junqi
+    - family-names: Yeo
+      given-names: Si Yong
+    - family-names: Yang
+      given-names: Xulei
+    - family-names: Zhu
+      given-names: Min

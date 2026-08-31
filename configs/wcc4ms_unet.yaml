@@ -1,0 +1,47 @@
+seed: 42
+
+model:
+  in_channels: 1
+  out_channels: 1
+  base_channels: 16
+  num_domains: 4
+  wavelet_levels: 2
+  wavelet_gain: 4.0
+
+data:
+  train_manifest: examples/manifests/train.csv
+  val_manifest: examples/manifests/val.csv
+  patch_size: [96, 96, 96]
+  hu_window: [-1000.0, 400.0]
+  normalize: window
+  mask_fraction: 0.3333333333
+  samples_per_epoch: null
+  num_workers: 8
+  random_flip: true
+
+training:
+  epochs: 80
+  batch_size: 8
+  optimizer: sgd
+  learning_rate: 0.01
+  momentum: 0.9
+  weight_decay: 0.0001
+  scheduler: cosine
+  amp: true
+  grad_clip_norm: null
+  output_dir: runs/wcc4ms_unet
+  save_every: 10
+
+loss:
+  dice_weight: 1.0
+  detection_weight: 1.0
+  kl_weight: 0.5
+  domain_weight: 0.1
+  focal_gamma: 1.0
+  focal_alpha: 0.25
+  symmetric_kl: false
+
+evaluation:
+  threshold: 0.5
+  inference_view: original
+

@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+runs/
+data/
+*.pt
+*.pth
+*.ckpt
+*.nii
+*.nii.gz
