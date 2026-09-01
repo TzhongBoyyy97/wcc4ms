@@ -1,7 +1,5 @@
 # WCC4MS
 
-[中文说明](README_zh-CN.md)
-
 Official PyTorch implementation of **Wavelet-Driven Cross-Domain Consistency for
 Mixed-Supervised 3D Tumor Segmentation**.
 
