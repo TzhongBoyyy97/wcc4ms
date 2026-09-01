@@ -1,6 +1,6 @@
 # WCC4MS
 
-Official PyTorch implementation of **Wavelet-Driven Cross-Domain Consistency for
+PyTorch implementation of **Wavelet-Driven Cross-Domain Consistency for
 Mixed-Supervised 3D Tumor Segmentation**.
 
 This repository contains the official WCC4MS model, KernelWave transform,
@@ -19,7 +19,7 @@ mixed-supervised training pipeline, evaluation protocol, and inference tools.
   and two-GPU `torchrun` support.
 - Candidate-centered training/evaluation, DSC and physical-spacing-aware HD95.
 
-The official implementation is organized as follows.
+The implementation is organized as follows.
 
 | Paper component | Code |
 |---|---|
