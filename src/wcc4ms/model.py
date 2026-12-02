@@ -1,4 +1,4 @@
-"""Official WCC4MS network with 3D U-Net and KernelWave dual views."""
+"""WCC4MS network with 3D U-Net and KernelWave dual views."""
 
 from __future__ import annotations
 
@@ -142,7 +142,7 @@ BranchOutput = dict[str, Union[Tensor, dict[str, Tensor]]]
 
 
 class WCC4MS(nn.Module):
-    """Official WCC4MS training graph with a 3D U-Net backbone.
+    """WCC4MS training graph with a 3D U-Net backbone.
 
     Smooth and sharp inputs are processed by the same network weights.  This
     Siamese execution is what makes the KL term an augmentation-consistency

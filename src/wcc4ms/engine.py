@@ -1,4 +1,4 @@
-"""Official WCC4MS training and validation loops."""
+"""WCC4MS training and validation loops."""
 
 from contextlib import nullcontext
 

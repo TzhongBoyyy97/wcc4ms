@@ -1,4 +1,4 @@
-"""Official WCC4MS Dice and HD95 evaluation metrics."""
+"""WCC4MS Dice and HD95 evaluation metrics."""
 
 from collections.abc import Sequence
 

@@ -1,4 +1,4 @@
-"""Official WCC4MS package for mixed-supervised 3D tumor segmentation."""
+"""WCC4MS package for mixed-supervised 3D tumor segmentation."""
 
 from .model import WCC4MS
 from .wavelet import KernelWave

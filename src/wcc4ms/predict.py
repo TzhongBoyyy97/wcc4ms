@@ -1,4 +1,4 @@
-"""Official WCC4MS inference entry point for localized lesion candidates."""
+"""WCC4MS inference entry point for localized lesion candidates."""
 
 import argparse
 from collections.abc import Sequence

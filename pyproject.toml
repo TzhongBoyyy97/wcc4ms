@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "wcc4ms"
 version = "1.0.0"
-description = "Official PyTorch implementation of Wavelet-Driven Cross-Domain Consistency for Mixed-Supervised 3D Tumor Segmentation"
+description = "PyTorch implementation of Wavelet-Driven Cross-Domain Consistency for Mixed-Supervised 3D Tumor Segmentation"
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}

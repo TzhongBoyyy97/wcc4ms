@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use the official WCC4MS implementation, please cite the WCC4MS paper."
-title: "Official PyTorch Implementation of WCC4MS"
+message: "If you use the WCC4MS implementation, please cite the WCC4MS paper."
+title: "WCC4MS PyTorch Implementation"
 type: software
 version: 1.0.0
 date-released: 2026-08-29

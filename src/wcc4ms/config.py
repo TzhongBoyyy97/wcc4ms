@@ -1,4 +1,4 @@
-"""Configuration helpers for the official WCC4MS training pipeline."""
+"""Configuration helpers for the WCC4MS training pipeline."""
 
 from pathlib import Path
 from typing import Any

@@ -1,4 +1,4 @@
-"""Official WCC4MS command-line training entry point."""
+"""WCC4MS command-line training entry point."""
 
 import argparse
 import json

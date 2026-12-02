@@ -1,4 +1,4 @@
-"""Official WCC4MS KernelWave regression tests."""
+"""WCC4MS KernelWave regression tests."""
 
 import torch
 

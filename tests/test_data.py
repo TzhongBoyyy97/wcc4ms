@@ -1,4 +1,4 @@
-"""Official WCC4MS data-pipeline regression tests."""
+"""WCC4MS data-pipeline regression tests."""
 
 import csv
 

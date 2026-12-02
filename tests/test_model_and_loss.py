@@ -1,4 +1,4 @@
-"""Official WCC4MS model and joint-loss regression tests."""
+"""WCC4MS model and joint-loss regression tests."""
 
 import torch
 

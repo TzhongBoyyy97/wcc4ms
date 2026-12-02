@@ -1,4 +1,4 @@
-"""Official manifest-driven WCC4MS dataset and mixed-supervision sampler."""
+"""Manifest-driven WCC4MS dataset and mixed-supervision sampler."""
 
 from __future__ import annotations
 

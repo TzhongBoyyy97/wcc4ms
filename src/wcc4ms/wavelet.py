@@ -1,4 +1,4 @@
-"""Official differentiable multi-level 3D Haar transform for KernelWave.
+"""Differentiable multi-level 3D Haar transform for KernelWave.
 
 The implementation is dependency-free beyond PyTorch.  It represents the eight
 separable Haar subbands as a grouped ``conv3d`` and uses the corresponding

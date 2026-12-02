@@ -1,4 +1,4 @@
-"""Runtime utilities for the official WCC4MS commands."""
+"""Runtime utilities for the WCC4MS commands."""
 
 import os
 import random

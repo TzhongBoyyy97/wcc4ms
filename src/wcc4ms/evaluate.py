@@ -1,4 +1,4 @@
-"""Official WCC4MS checkpoint evaluation entry point."""
+"""WCC4MS checkpoint evaluation entry point."""
 
 import argparse
 import json

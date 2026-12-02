@@ -1,4 +1,4 @@
-"""Official WCC4MS losses corresponding to paper Eqs. (7-11)."""
+"""WCC4MS losses corresponding to paper Eqs. (7-11)."""
 
 import torch
 from torch import Tensor, nn
