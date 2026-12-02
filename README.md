@@ -3,7 +3,7 @@
 PyTorch implementation of **Wavelet-Driven Cross-Domain Consistency for
 Mixed-Supervised 3D Tumor Segmentation**.
 
-This repository contains the official WCC4MS model, KernelWave transform,
+This repository contains the WCC4MS model, KernelWave transform,
 mixed-supervised training pipeline, evaluation protocol, and inference tools.
 
 ## What is implemented
@@ -127,7 +127,7 @@ wcc4ms-predict \
 Use `--box z1 y1 x1 z2 y2 x2` instead of `--center`, and add `--probability` to
 save probabilities rather than a thresholded mask.
 
-## Official experiment configuration
+## Experiment configuration
 
 | Setting | Value |
 |---|---:|
@@ -142,7 +142,7 @@ save probabilities rather than a thresholded mask.
 | Scheduler | Cosine annealing |
 | Loss weights `(Dice, detection, KL, domain)` | `(1, 1, 0.5, 0.1)` |
 
-## Official implementation details
+## Implementation details
 
 The released implementation uses the following settings:
 
@@ -158,7 +158,7 @@ The released implementation uses the following settings:
 5. **KL direction.** The default computes the directional KL written in Eq. (9).
    Set `symmetric_kl: true` for a symmetric variant.
 
-For paper-table evaluation, use the official patient-level splits, annotation
+For paper-table evaluation, use the patient-level splits, annotation
 conversion, preprocessing settings, and random seeds together with the default config.
 
 ## Tests
